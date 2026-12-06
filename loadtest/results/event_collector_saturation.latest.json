@@ -2,65 +2,65 @@
   "test": "event_collector_saturation",
   "target": "POST /events (event_collector, 단일 인스턴스·SQLite WAL)",
   "slo": "p95<500ms AND error_rate<1%",
-  "saturation_eps": 200,
-  "first_break_eps": 300,
+  "saturation_eps": 300,
+  "first_break_eps": 450,
   "stages": [
     {
       "rate": 100,
-      "p95_ms": 2.7,
+      "p95_ms": 1.6,
       "err_rate": 0,
       "reqs": 4000,
       "slo_ok": true
     },
     {
       "rate": 150,
-      "p95_ms": 2.6,
+      "p95_ms": 1.6,
       "err_rate": 0,
       "reqs": 6000,
       "slo_ok": true
     },
     {
       "rate": 200,
-      "p95_ms": 2.4,
+      "p95_ms": 2,
       "err_rate": 0,
       "reqs": 8000,
       "slo_ok": true
     },
     {
       "rate": 300,
-      "p95_ms": 1125.9,
+      "p95_ms": 8,
       "err_rate": 0,
-      "reqs": 8101,
-      "slo_ok": false
+      "reqs": 12000,
+      "slo_ok": true
     },
     {
       "rate": 450,
-      "p95_ms": 1559.2,
+      "p95_ms": 778.5,
       "err_rate": 0,
-      "reqs": 8472,
+      "reqs": 16608,
       "slo_ok": false
     },
     {
       "rate": 600,
-      "p95_ms": 2025.6,
+      "p95_ms": 1172.8,
       "err_rate": 0,
-      "reqs": 8971,
+      "reqs": 18935,
       "slo_ok": false
     },
     {
       "rate": 800,
-      "p95_ms": 2327.2,
+      "p95_ms": 1011.4,
       "err_rate": 0,
-      "reqs": 8928,
+      "reqs": 26530,
       "slo_ok": false
     },
     {
       "rate": 1000,
-      "p95_ms": 3694.5,
+      "p95_ms": 1170,
       "err_rate": 0,
-      "reqs": 8192,
+      "reqs": 26283,
       "slo_ok": false
     }
   ],
-  "generated_at": "2026-11-29T23:07:36.440Z"
+  "generated_at": "2026-12-06T23:11:24.305Z"
 }
