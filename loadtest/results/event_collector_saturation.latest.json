@@ -7,60 +7,60 @@
   "stages": [
     {
       "rate": 100,
-      "p95_ms": 1.6,
+      "p95_ms": 1.5,
       "err_rate": 0,
-      "reqs": 4000,
+      "reqs": 3999,
       "slo_ok": true
     },
     {
       "rate": 150,
-      "p95_ms": 1.6,
+      "p95_ms": 101.8,
       "err_rate": 0,
-      "reqs": 6000,
+      "reqs": 5980,
       "slo_ok": true
     },
     {
       "rate": 200,
-      "p95_ms": 2,
+      "p95_ms": 40.6,
       "err_rate": 0,
       "reqs": 8000,
       "slo_ok": true
     },
     {
       "rate": 300,
-      "p95_ms": 8,
+      "p95_ms": 382.3,
       "err_rate": 0,
-      "reqs": 12000,
+      "reqs": 11777,
       "slo_ok": true
     },
     {
       "rate": 450,
-      "p95_ms": 778.5,
+      "p95_ms": 1200.5,
       "err_rate": 0,
-      "reqs": 16608,
+      "reqs": 14138,
       "slo_ok": false
     },
     {
       "rate": 600,
-      "p95_ms": 1172.8,
+      "p95_ms": 987.8,
       "err_rate": 0,
-      "reqs": 18935,
+      "reqs": 20604,
       "slo_ok": false
     },
     {
       "rate": 800,
-      "p95_ms": 1011.4,
+      "p95_ms": 924,
       "err_rate": 0,
-      "reqs": 26530,
+      "reqs": 27401,
       "slo_ok": false
     },
     {
       "rate": 1000,
-      "p95_ms": 1170,
+      "p95_ms": 1074.2,
       "err_rate": 0,
-      "reqs": 26283,
+      "reqs": 30339,
       "slo_ok": false
     }
   ],
-  "generated_at": "2026-12-06T23:11:24.305Z"
+  "generated_at": "2026-12-14T07:03:21.014Z"
 }
